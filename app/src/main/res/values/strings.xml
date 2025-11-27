@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Sonaro</string>
+
+    <!-- Sign up / Crear cuenta -->
+    <string name="titulo_signup">Crear Cuenta</string>
+    <string name="ingresa_contraseña">Ingresa tu contraseña</string>
+    <string name="confirma_contraseña">Confirma tu contraseña</string>
+    <string name="boton_registrarse">Registrarse</string>
+
+    <!-- Login / Iniciar sesión -->
+    <string name="titulo_login">Iniciar Sesión</string>
+    <string name="boton_ingresar">Ingresar</string>
+
+    <!-- Productos -->
+    <string name="product_image_description">Imagen del producto</string>
+</resources>

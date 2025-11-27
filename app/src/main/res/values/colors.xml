@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta Luthier -->
+    <color name="neutral_black">#1B1B1B</color>
+    <color name="dark_coffee">#2E2A24</color>
+    <color name="lighter_dark_coffee">#403A32</color> <!-- Café más claro para tarjetas -->
+    <color name="light_wood">#C49A6C</color>
+    <color name="warm_beige">#E8DCC0</color>
+    <color name="light_celeste">#80DEEA</color> <!-- Celeste Vibrante -->
+
+    <!-- Colores para el estado de la orden -->
+    <color name="status_pending">#FFC107</color> <!-- Amarillo -->
+    <color name="status_paid">#4CAF50</color>    <!-- Verde -->
+    <color name="status_shipped">#2196F3</color> <!-- Azul -->
+    <color name="status_delivered">#8BC34A</color><!-- Verde claro -->
+    <color name="status_cancelled">#F44336</color><!-- Rojo -->
+
+    <!-- Colores estándar de Android Material Theme (remanentes) -->
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+</resources>
